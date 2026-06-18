@@ -1,0 +1,104 @@
+Refrigerator
+Washing machine
+Dryer
+Dishwasher
+Microwave oven
+Conventional oven
+Air conditioner
+Space heater
+Dehumidifier
+Humidifier
+Air purifier
+Vacuum cleaner
+Robot vacuum
+Laptop computer
+Desktop computer
+Monitor
+Printer
+Scanner
+External hard drive
+Router
+Smart TV
+Soundbar
+Home theater system
+Speakers
+Headphones
+Gaming console
+Camera
+Smartphone
+Tablet
+E-reader
+Smartwatch
+Coffee maker
+Blender
+Food processor
+Stand mixer
+Slow cooker
+Pressure cooker
+Toaster
+Toaster oven
+Electric kettle
+Rice cooker
+Dining table
+Desk
+Office chair
+Couch
+Bed frame
+Mattress
+Dresser
+Bookshelf
+Wardrobe
+Nightstand
+Coffee table
+TV stand
+Filing cabinet
+Tool chest
+Power drill
+Circular saw
+Lawn mower
+Leaf blower
+Pressure washer
+Ladder
+Bicycle
+Treadmill
+Elliptical machine
+Weight bench
+Barbell set
+Dumbbells
+Rowing machine
+Kayak
+Tent
+Sleeping bag
+Backpack
+Suitcase
+Musical instrument guitar
+Piano keyboard
+Drum set
+Amplifier
+Microphone
+Telescope
+Microscope
+Sewing machine
+Iron
+Ironing board
+Fan
+Space heater
+Wall clock
+Safe
+Fire extinguisher
+Smoke detector
+Carbon monoxide detector
+Doorbell camera
+Security camera
+Door lock
+Flashlight
+Power bank
+Surge protector
+Extension cord
+Tool box
+Screwdriver set
+Wrench set
+Hammer
+Pliers
+Level
+Tape measure

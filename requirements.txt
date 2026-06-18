@@ -1,0 +1,11 @@
+beautifulsoup4
+dash
+flask
+google-genai
+markdown
+pandas
+pydantic
+python-dotenv
+requests
+selenium
+pytest

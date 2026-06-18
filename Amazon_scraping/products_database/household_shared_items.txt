@@ -1,0 +1,101 @@
+Refrigerator
+Oven
+Microwave
+Dishwasher
+Washing machine
+Dryer
+Vacuum cleaner
+Mop
+Broom
+Trash cans
+Recycling bins
+Dining table
+Dining chairs
+Couch
+Coffee table
+TV
+TV stand
+Lamps
+Ceiling lights
+Curtains
+Blinds
+Area rugs
+Throw pillows
+Blankets
+Bedding
+Towels
+Shower curtain
+Bathroom storage
+Kitchen table
+Kitchen chairs
+Pots and pans
+Dishes
+Glassware
+Silverware
+Cutting boards
+Mixing bowls
+Baking sheets
+Cookware
+Utensils
+Dish rack
+Trash bags
+Paper towels
+Toilet paper
+Cleaning supplies
+All-purpose cleaner
+Laundry detergent
+Dish soap
+Hand soap
+Air freshener
+Candles
+Picture frames
+Wall art
+Mirrors
+Coat rack
+Shoe rack
+Bookshelf
+Storage bins
+Closet organizers
+Hangers
+Iron
+Ironing board
+Step stool
+Ladder
+Tool box
+Extension cords
+Surge protectors
+Batteries
+Light bulbs
+Smoke detectors
+Carbon monoxide detector
+Fire extinguisher
+First aid kit
+Thermostat
+Fan
+Space heater
+Humidifier
+Dehumidifier
+Air purifier
+Water filter
+Coffee maker
+Toaster
+Blender
+Food processor
+Slow cooker
+Rice cooker
+Electric kettle
+Grill
+Outdoor furniture
+Patio umbrella
+Garden hose
+Lawn mower
+Snow shovel
+Welcome mat
+Mailbox
+House numbers
+Doorbell
+Security camera
+Smart home hub
+Router
+Printer
+Office supplies
